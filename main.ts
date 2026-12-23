@@ -1,12 +1,16 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Senja Grand Prix lives in game/ as plain static files for a desktop browser, and this
+// entrypoint (Node 22, standard library only) hands it in: it copies game/ and screenshots/
+// beside this file into /output and writes /output/dossier.json for the judge, using the
+// vendored make.fun library. Nothing here needs the network; the race itself runs fully
+// offline once the page is open.
+//
+// The game is a pseudo-3D kart racer set on a beach road at sunset, where eight drivers
+// contest three laps against AI rivals. Sliding through corners charges a drift boost with
+// two tiers, item pickups can swing positions, and the screen carries a HUD with a minimap
+// and a speedometer throughout. Finishing brings a podium ceremony with confetti, while
+// WebAudio supplies the engine and effects; driving works from the keyboard, with the mouse
+// handling menu choices. Screenshots in screenshots/ (the first by name is the cover) show
+// the start grid, the drift, the items, and the podium.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
